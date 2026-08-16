@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    background: #eee9e1;
+    color: #292522;
+    font-family: Arial, sans-serif;
+}
+
+.converter {
+    width: 100%;
+    max-width: 600px;
+    padding: 45px;
+    background: #ffffff;
+    border: 1px solid #d8d1c8;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.small-title {
+    margin-bottom: 15px;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #766b61;
+}
+
+h1 {
+    margin-bottom: 15px;
+    font-family: Georgia, serif;
+    font-size: 48px;
+    line-height: 1.05;
+    font-weight: normal;
+}
+
+.subtitle {
+    margin-bottom: 30px;
+    color: #706861;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.input-box {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cfc7bd;
+    background: #faf9f7;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #292522;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: #292522;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+button:hover {
+    background: #4b433d;
+}
+
+#error {
+    min-height: 22px;
+    margin-top: 15px;
+    color: #b3261e;
+    font-size: 14px;
+}
+
+.results {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.result-card {
+    padding: 20px 12px;
+    text-align: center;
+    background: #eee9e1;
+}
+
+.result-card span {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 12px;
+    color: #766b61;
+}
+
+.result-card strong {
+    font-size: 18px;
+}
+
+@media (max-width: 600px) {
+
+    .converter {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .results {
+        grid-template-columns: 1fr;
+    }
+}
